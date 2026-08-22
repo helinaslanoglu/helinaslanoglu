@@ -10,7 +10,7 @@ QA Automation Engineer specializing in building scalable, maintainable test auto
 
 ---
 
-### 🛠️ Tech Stack & Core Competencies
+### Tech Stack & Core Competencies
 
 | Domain | Technologies & Practices |
 | :--- | :--- |
@@ -21,9 +21,9 @@ QA Automation Engineer specializing in building scalable, maintainable test auto
 
 ---
 
-### 🚀 Featured Project
+###  Featured Project
 
-#### 📦 [QA Automation Framework](https://github.com/helinaslanoglu/qa-automation-framework)
+#### [QA Automation Framework](https://github.com/helinaslanoglu/qa-automation-framework)
 *A production-like, modular test automation solution built with Playwright and TypeScript.*
 
 - ✅ **Verified Execution**: **172/172 test runs passed** across UI, API, integration, accessibility, and visual regression suites.
@@ -33,7 +33,7 @@ QA Automation Engineer specializing in building scalable, maintainable test auto
 
 ---
 
-### ⚙️ Engineering Principles
+###  Engineering Principles
 
 - **Maintainable Architecture**: Strict separation of Page Objects, API clients, test data, and specs.
 - **Zero Flakiness**: Playwright auto-waiting and explicit condition assertions—no `waitForTimeout` delays.
