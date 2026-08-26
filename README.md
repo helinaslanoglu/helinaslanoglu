@@ -26,10 +26,10 @@ QA Automation Engineer specializing in building scalable, maintainable test auto
 #### [QA Automation Framework](https://github.com/helinaslanoglu/qa-automation-framework)
 *A production-like, modular test automation solution built with Playwright and TypeScript.*
 
-- ✅ **Verified Execution**: **172/172 test runs passed** across UI, API, integration, accessibility, and visual regression suites.
-- 🔌 **UI & API Integration**: Merged functional UI tests (POM) with API testing (`APIRequestContext`) using typed API abstractions.
-- 🛡️ **Resilient Design**: Custom Playwright fixtures, dynamic test data generation, and `data-test` selectors (zero static waits).
-- ⚙️ **CI/CD & Diagnostics**: Automated with **GitHub Actions**, ESLint quality gates, Playwright Trace Viewer, screenshots, and videos.
+- **Verified Execution**: **172/172 test runs passed** across UI, API, integration, accessibility, and visual regression suites.
+- **UI & API Integration**: Merged functional UI tests (POM) with API testing (`APIRequestContext`) using typed API abstractions.
+- **Resilient Design**: Custom Playwright fixtures, dynamic test data generation, and `data-test` selectors (zero static waits).
+- **CI/CD & Diagnostics**: Automated with **GitHub Actions**, ESLint quality gates, Playwright Trace Viewer, screenshots, and videos.
 
 ---
 
