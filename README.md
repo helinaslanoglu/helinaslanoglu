@@ -17,7 +17,7 @@ QA Automation Engineer specializing in building scalable, maintainable test auto
 | **Test Automation** | **Playwright**, **TypeScript**, JavaScript, Page Object Model (POM), Custom Fixtures |
 | **API Testing** | REST API Automation, `APIRequestContext`, Schema Validation, API Client Abstraction |
 | **Quality Engineering** | Functional UI, Integration, Cross-Browser, Accessibility (Axe-core), Visual Regression |
-| **CI/CD & Tooling** | GitHub Actions Quality Gates, Git, npm, ESLint, `tsc`, HTML & Trace Reporting |
+| **CI/CD & Tooling** | GitHub Actions Quality Gates, Git,Azure pipelines,Jenkins, npm, ESLint, `tsc`, HTML & Trace Reporting |
 
 ---
 
